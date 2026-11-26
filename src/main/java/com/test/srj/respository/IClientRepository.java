@@ -1,8 +1,8 @@
-package com.chubb.test.respository;
+package com.test.srj.respository;
 
 import java.util.List;
 
-import com.chubb.test.model.Client;
+import com.test.srj.model.Client;
 
 public interface IClientRepository {
 	

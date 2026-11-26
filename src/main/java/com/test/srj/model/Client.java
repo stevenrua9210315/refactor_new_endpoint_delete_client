@@ -1,4 +1,4 @@
-package com.chubb.test.model;
+package com.test.srj.model;
 
 import jakarta.persistence.*;
 import lombok.Getter;

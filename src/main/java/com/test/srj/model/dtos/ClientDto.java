@@ -1,4 +1,4 @@
-package com.chubb.test.model.dtos;
+package com.test.srj.model.dtos;
 
 import lombok.Getter;
 import lombok.Setter;

@@ -1,4 +1,4 @@
-package com.chubb.test.service;
+package com.test.srj.service;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -7,9 +7,9 @@ import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.chubb.test.model.Client;
-import com.chubb.test.model.dtos.ClientDto;
-import com.chubb.test.respository.IClientRepository;
+import com.test.srj.model.Client;
+import com.test.srj.model.dtos.ClientDto;
+import com.test.srj.respository.IClientRepository;
 
 
 @Service

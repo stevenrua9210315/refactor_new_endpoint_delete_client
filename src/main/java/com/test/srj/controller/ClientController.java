@@ -1,4 +1,4 @@
-package com.chubb.test.controller;
+package com.test.srj.controller;
 
 import java.util.List;
 
@@ -7,9 +7,9 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
-import com.chubb.test.model.dtos.ClientDto;
-import com.chubb.test.model.dtos.ServiceResponse;
-import com.chubb.test.service.IClientService;
+import com.test.srj.model.dtos.ClientDto;
+import com.test.srj.model.dtos.ServiceResponse;
+import com.test.srj.service.IClientService;
 
 @RestController
 @CrossOrigin(origins = { "http://localhost:8080" })
